@@ -2,6 +2,8 @@
 
 About one page in total. A few lines or bullet points under each heading is enough.
 
+Include here:
+
 - AI assistant used, if any
 - Approximate time spent
 
@@ -22,7 +24,7 @@ About one page in total. A few lines or bullet points under each heading is enou
 
 ## 4. Running it for real
 
-> What are a few practical problems would you anticipate happening and how would you mitigate
+> What are a few practical problems you would anticipate happening and how would you mitigate?
 
 ## 5. What you noticed, and what you would do next
 
